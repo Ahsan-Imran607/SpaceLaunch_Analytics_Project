@@ -1,0 +1,6 @@
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Jupyter backup files
+.ipynb_checkpoints/
