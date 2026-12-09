@@ -10,6 +10,11 @@ An ETL and Exploratory Data Analysis (EDA) project focused on collecting, proces
 - Perform EDA to identify launch trends and patterns.
 - Explore insights through an interactive Streamlit dashboard.
 
+## Dashboard Appearance
+- Switch between dark and light mode.
+- Choose a theme color, font style and text size from the "Theme & font" menu.
+- Use "Refresh data" to reload the latest data.
+
 ## Technologies
 - Python
 - Requests, Pandas, NumPy
