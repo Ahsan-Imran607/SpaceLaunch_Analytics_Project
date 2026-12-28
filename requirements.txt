@@ -1,5 +1,12 @@
-streamlit
+
+requests
 pandas
+pydantic
+matplotlib
+seaborn
 plotly
 numpy
 python-dotenv
+streamlit>=1.50
+notebook
+ipykernel
