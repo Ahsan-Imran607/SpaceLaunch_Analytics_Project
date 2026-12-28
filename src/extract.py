@@ -2,14 +2,15 @@
 import requests
 import json
 import os
+from dotenv import load_dotenv
 import time
 from datetime import datetime
 
 # ==========================================
 # CONFIGURATION
 # ==========================================
-
-API_URL = "https://ll.thespacedevs.com/2.3.0/launches/previous/"
+load_dotenv()
+API_URL = os.getenv("API_URL")
 
 RAW_FOLDER = "data/raw"
 
